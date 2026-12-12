@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shorts-tracker"
+version = "1.0.0"
+description = "Track how your YouTube Shorts perform over time: daily snapshots, growth, best posting times, HTML dashboard."
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "Roux Duvenhage" }]
+requires-python = ">=3.10"
+dependencies = []   # standard library only
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+shorts-tracker = "shortstrack.cli:main"
+
+[tool.setuptools]
+packages = ["shortstrack"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

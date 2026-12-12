@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+.venv/
+*.db
+report.html
+.env
+.DS_Store
+Thumbs.db
